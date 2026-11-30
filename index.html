@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mehrdad Dastouri — Machine Learning, Conformal Risk Control &amp; Market Microstructure</title>
+  <meta name="description" content="Mehrdad Dastouri — Independent Researcher in Machine Learning, Time-Series Foundation Models, Online Conformal Risk Control, Distributionally Robust Reinforcement Learning, and Quantitative Market Microstructure.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="canonical" href="https://mehrdaddastouri.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Mehrdad Dastouri — Machine Learning, Conformal Risk Control &amp; Market Microstructure">
+  <meta property="og:description" content="Independent Researcher working on Online Conformal Risk Control for Time-Series Foundation Models, Distributionally Robust Reinforcement Learning, and Quantitative Market Microstructure.">
+  <meta property="og:url" content="https://mehrdaddastouri.github.io/">
+  <meta property="og:image" content="https://mehrdaddastouri.github.io/assets/img/profile.jpg?v=20261126">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mehrdad Dastouri",
+    "url": "https://mehrdaddastouri.github.io/",
+    "image": "https://mehrdaddastouri.github.io/assets/img/profile.jpg?v=20261126",
+    "jobTitle": "Machine Learning, Conformal Risk Control & Market Microstructure Researcher",
+    "description": "Independent Researcher focusing on Online Conformal Risk Control for Time-Series Foundation Models, Distributionally Robust Reinforcement Learning, Stochastic Control, and Quantitative Market Microstructure.",
+    "email": "mailto:s.dastouri@alumni.sbu.ac.ir",
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Shahid Beheshti University"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Isfahan University of Technology"
+      }
+    ],
+    "knowsAbout": [
+      "Time-Series Foundation Models",
+      "Online Conformal Risk Control",
+      "Uncertainty Quantification under Distribution Shift",
+      "Distributionally Robust Reinforcement Learning",
+      "Quantitative Market Microstructure",
+      "Stochastic Control & Automated Market Makers"
+    ],
+    "sameAs": [
+      "https://orcid.org/0009-0003-7959-770X",
+      "https://github.com/MehrdadDastouri",
+      "https://www.linkedin.com/in/seyedmehrdad-dastouri-b855a93a2",
+      "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=14097988",
+      "https://doi.org/10.5281/zenodo.24699770",
+      "https://doi.org/10.5281/zenodo.24700165",
+      "https://doi.org/10.5281/zenodo.24700405",
+      "https://doi.org/10.5281/zenodo.24700163"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Mehrdad Dastouri</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#toolkit">Toolkit</a>
+        <a href="mailto:s.dastouri@alumni.sbu.ac.ir">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div>
+        <h1>Mehrdad Dastouri</h1>
+        <p class="hero-subtitle">Machine Learning, Conformal Risk Control &amp; Quantitative Market Microstructure Researcher</p>
+        <p class="hero-affiliation">Independent Researcher &middot; M.Sc. Computer Science (Data Mining), Shahid Beheshti University</p>
+        <p class="hero-bio">
+          My research develops strictly causal, distribution-free uncertainty quantification and distributionally robust control methods for non-stationary sequential systems. Across two complementary tracks, I study delay-compensated online conformal risk control for Time-Series Foundation Models and high-frequency streams, alongside Wasserstein-robust reinforcement learning and stochastic control for automated and limit-order-book markets.
+        </p>
+        <div class="links-row">
+          <a class="pill pill-primary" href="#research">Research &amp; DOIs</a>
+          <a class="pill" href="https://orcid.org/0009-0003-7959-770X" target="_blank" rel="noopener">ORCID</a>
+          <a class="pill" href="https://github.com/MehrdadDastouri" target="_blank" rel="noopener">GitHub</a>
+          <a class="pill" href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=14097988" target="_blank" rel="noopener">SSRN</a>
+          <a class="pill" href="https://www.linkedin.com/in/seyedmehrdad-dastouri-b855a93a2" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="pill" href="mailto:s.dastouri@alumni.sbu.ac.ir">Email</a>
+        </div>
+      </div>
+      <div class="hero-photo"><img src="assets/img/profile.jpg?v=20261126" alt="Mehrdad Dastouri" loading="eager"></div>
+    </section>
+
+    <section id="research">
+      <h2>Research &amp; Working Papers</h2>
+
+      <div class="tracks-grid" aria-label="Research Tracks">
+        <a class="track-box" href="#track-conformal">
+          <span class="track-kicker">Track I &middot; AI / ML &amp; Time Series</span>
+          <span class="track-name">Conformal Risk Control &amp; Time-Series Foundation Models</span>
+          <span class="track-desc">Delay-compensated online conformal control (RADC-PID, Sig-TS-DPID), zero-leakage streaming verification, and regime-aware recalibration.</span>
+        </a>
+        <a class="track-box" href="#track-control">
+          <span class="track-kicker">Track II &middot; Quant &amp; Stochastic Control</span>
+          <span class="track-name">Distributionally Robust Control &amp; Market Microstructure</span>
+          <span class="track-desc">1-Wasserstein DR-PPO for Uniswap v4 dynamic fees, exact HJB perturbations for CLOB market making, and Bayesian changepoint variance reset.</span>
+        </a>
+      </div>
+
+      <!-- ===================== TRACK I ===================== -->
+      <h3 class="track-heading" id="track-conformal">Track I &mdash; Conformal Risk Control &amp; Time-Series Foundation Models</h3>
+
+      <article class="paper-card">
+        <span class="paper-tag">Working Paper &middot; Zenodo DOI 10.5281/zenodo.24699770</span>
+        <h3 class="paper-title">Regime-Aware Delay-Compensated Conformal Risk Control for Time-Series Foundation Models Under Non-Stationary Distribution Shifts</h3>
+        <p class="paper-meta">Mehrdad Dastouri (Solo Author) &middot; 2026 &middot; Working Paper (14 Pages) &middot; Code &amp; Locked Benchmark v3</p>
+        <p class="paper-abstract">
+          Introduces <code>RADC-PID</code>, a strictly causal, model-agnostic online conformal risk controller for multi-horizon probabilistic forecasting (<code>H &isin; {12, 24, 48}</code>) over pretrained Time-Series Foundation Models (<code>Chronos-Bolt-Base</code>) and supervised quantile Transformers (<code>Quantile PatchTST</code>) across 6 non-financial operational domains (120 streaming trajectories; 264,000 post-warmup intervals). Proves dual bias mechanisms for naive delay compensation (Theorem 1) and establishes an exact <code>O(H/T)</code> distribution-free bound via constant-gain linear telescoping (Theorem 2), paired with bit-exact future-perturbation causality verification.
+        </p>
+
+        <div class="metrics-grid">
+          <div class="metric">
+            <span class="metric-val">0.0367</span>
+            <span class="metric-lbl">Lowest LCE-200 on 6 / 6 non-financial domains</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">&minus;36.2%</span>
+            <span class="metric-lbl">Normalized Winkler cut at H=48 (&minus;22.1% overall)</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">&minus;0.02%</span>
+            <span class="metric-lbl">Signed coverage bias (Theorem 2 telescoping)</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">24 / 24</span>
+            <span class="metric-lbl">Zero-leakage causality pytest checks passed</span>
+          </div>
+        </div>
+
+        <div class="paper-actions">
+          <a class="btn-small btn-doi" href="https://doi.org/10.5281/zenodo.24699770" target="_blank" rel="noopener">DOI: 10.5281/zenodo.24699770</a>
+          <a class="btn-small" href="https://github.com/MehrdadDastouri/tsfm-conformal-control" target="_blank" rel="noopener">Code &amp; Benchmarks</a>
+          <a class="btn-small" href="mailto:s.dastouri@alumni.sbu.ac.ir?subject=Request%3A%20RADC-PID%20Working%20Paper%20(2026)">Manuscript (Upon Request)</a>
+          <button class="btn-small" id="bibToggle4" type="button">BibTeX</button>
+        </div>
+
+        <div class="bibtex-wrap" id="bibtexBox4">
+          <button class="btn-small copy-btn" id="bibCopy4" type="button">Copy</button>
+          <pre id="bibtexText4">@software{dastouri2026radcpid,
+  title   = {Regime-Aware Delay-Compensated Conformal Risk Control for Time-Series Foundation Models Under Non-Stationary Distribution Shifts},
+  author  = {Dastouri, Mehrdad},
+  year    = {2026},
+  version = {1.0.0},
+  doi     = {10.5281/zenodo.24699770},
+  url     = {https://github.com/MehrdadDastouri/tsfm-conformal-control}
+}</pre>
+        </div>
+      </article>
+
+      <article class="paper-card" style="margin-top: 1.5rem;">
+        <span class="paper-tag">Working Paper &middot; Zenodo DOI 10.5281/zenodo.24700165</span>
+        <h3 class="paper-title">Delay-Compensated Conformal Risk Control Under Non-Stationary Microstructure Regimes: Stabilized Path Signatures, Two-Time-Scale Score Tracking, and Online Recalibration</h3>
+        <p class="paper-meta">Mehrdad Dastouri (Solo Author) &middot; 2026 &middot; Working Paper (14 Pages)</p>
+        <p class="paper-abstract">
+          Introduces <code>Sig-TS-DPID</code>, a strictly causal framework combining <code>asinh</code>-stabilized depth-3 intra-bar path signatures, Two-Time-Scale Delay-Compensated Score-Space Conformal PID control, causal early upper-breach detection for monotone realized variance, and online regime-modulated logit recalibration. Proves that single-integrator regime-modulated conformal controllers exhibit a structural equilibrium ratchet bias, and removes it via decoupled slow-integrator and burst channels while preserving an <code>O(H / (&eta;<sub>calm</sub>T))</code> distribution-free coverage guarantee across 15.81M Binance 1-second ETH/USDC observations (52,703 5-minute bars) with 15-path Purged CPCV.
+        </p>
+
+        <div class="metrics-grid">
+          <div class="metric">
+            <span class="metric-val">2.601</span>
+            <span class="metric-lbl">Lowest Aug Winkler score (9 competitors)</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">77.1%</span>
+            <span class="metric-lbl">Worst-case 24h local cov. (vs. 50.7% raw)</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">&minus;44.9%</span>
+            <span class="metric-lbl">Crash ECE cut under prior shift (0.0195)</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">2.350 bps</span>
+            <span class="metric-lbl">Lowest Aug 5m VaR pinball (CC passed)</span>
+          </div>
+        </div>
+
+        <div class="paper-actions">
+          <a class="btn-small btn-doi" href="https://doi.org/10.5281/zenodo.24700165" target="_blank" rel="noopener">DOI: 10.5281/zenodo.24700165</a>
+          <a class="btn-small" href="https://github.com/MehrdadDastouri/sig-ts-dpid-conformal" target="_blank" rel="noopener">Code &amp; Benchmarks</a>
+          <a class="btn-small" href="mailto:s.dastouri@alumni.sbu.ac.ir?subject=Request%3A%20Sig-TS-DPID%20Working%20Paper%20(2026)">Manuscript (Upon Request)</a>
+          <button class="btn-small" id="bibToggle3" type="button">BibTeX</button>
+        </div>
+
+        <div class="bibtex-wrap" id="bibtexBox3">
+          <button class="btn-small copy-btn" id="bibCopy3" type="button">Copy</button>
+          <pre id="bibtexText3">@software{dastouri2026conformal,
+  title   = {Delay-Compensated Conformal Risk Control Under Non-Stationary Microstructure Regimes: Stabilized Path Signatures, Two-Time-Scale Score Tracking, and Online Recalibration},
+  author  = {Dastouri, Mehrdad},
+  year    = {2026},
+  version = {1.0.0},
+  doi     = {10.5281/zenodo.24700165},
+  url     = {https://github.com/MehrdadDastouri/sig-ts-dpid-conformal}
+}</pre>
+        </div>
+      </article>
+
+      <!-- ===================== TRACK II ===================== -->
+      <h3 class="track-heading" id="track-control">Track II &mdash; Distributionally Robust Control &amp; Market Microstructure</h3>
+
+      <article class="paper-card">
+        <span class="paper-tag">Working Paper &middot; SSRN 7755523 &middot; Zenodo DOI 10.5281/zenodo.24700405</span>
+        <h3 class="paper-title">Distributionally Robust Reinforcement Learning for Dynamic Fee Mechanisms under Non-Stationary Order Flow in Automated Market Makers</h3>
+        <p class="paper-meta">Mehrdad Dastouri (Solo Author) &middot; 2026 &middot; Working Paper &amp; Extended Technical Monograph</p>
+        <p class="paper-abstract">
+          Models dynamic swap-fee control for Uniswap v4 <code>beforeSwap</code> hooks as an oracle-free Robust MDP nested inside a sequential Stackelberg game with closed-form KKT CEX-DEX arbitrage clearing and empirically calibrated fee-elastic retail demand. Anchors fees on an uncapped validation-calibrated volatility floor (c<sub>base</sub> = 20.0) with a bounded residual (&plusmn;25 bps) trained via Joint 1-Wasserstein Residual DR-PPO, then distills the converged actor via L2-regularized ridge regression into a deterministic 15-coefficient O(1) polynomial. Calibrated to 15.8M 1-second Binance ETH/USDC observations and 31,252 Ethereum mainnet Uniswap v3 swaps (April&ndash;September 2024), ranking first under continuous adversarial state spoofing and transferring zero-shot to Layer-2 (2s and 1s) block cadences.
+        </p>
+
+        <div class="metrics-grid">
+          <div class="metric">
+            <span class="metric-val">&minus;57.5%</span>
+            <span class="metric-lbl">Aug 2024 crash Net LVR vs. 5 bps static</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">&minus;59.4%</span>
+            <span class="metric-lbl">Maximum Drawdown reduction</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">94.1%</span>
+            <span class="metric-lbl">Full-info oracle PnL (stationary, oracle-free)</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">&lt;2,000</span>
+            <span class="metric-lbl">EVM gas via 15-coeff O(1) distillation</span>
+          </div>
+        </div>
+
+        <div class="paper-actions">
+          <a class="btn-small btn-doi" href="https://doi.org/10.5281/zenodo.24700405" target="_blank" rel="noopener">DOI: 10.5281/zenodo.24700405</a>
+          <a class="btn-small" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755523" target="_blank" rel="noopener">SSRN 7755523</a>
+          <a class="btn-small" href="https://github.com/MehrdadDastouri/amm-dr-rl-uniswap-v4" target="_blank" rel="noopener">Code &amp; Benchmarks</a>
+          <a class="btn-small" href="mailto:s.dastouri@alumni.sbu.ac.ir?subject=Request%3A%20AMM%20DR-RL%20Working%20Paper%20%26%20Technical%20Monograph%20(2026)">Manuscript (Upon Request)</a>
+          <button class="btn-small" id="bibToggle" type="button">BibTeX</button>
+        </div>
+
+        <div class="bibtex-wrap" id="bibtexBox">
+          <button class="btn-small copy-btn" id="bibCopy" type="button">Copy</button>
+          <pre id="bibtexText">@article{dastouri2026amm,
+  title   = {Distributionally Robust Reinforcement Learning for Dynamic Fee Mechanisms under Non-Stationary Order Flow in Automated Market Makers},
+  author  = {Dastouri, Mehrdad},
+  year    = {2026},
+  journal = {SSRN Electronic Journal},
+  note    = {SSRN Working Paper No. 7755523},
+  doi     = {10.5281/zenodo.24700405},
+  url     = {https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7755523}
+}</pre>
+        </div>
+      </article>
+
+      <article class="paper-card" style="margin-top: 1.5rem;">
+        <span class="paper-tag">Working Paper &middot; Zenodo DOI 10.5281/zenodo.24700163</span>
+        <h3 class="paper-title">Regime-Aware Distributionally Robust Market Making in Non-Stationary CLOBs: Exact Wasserstein-1 HJB Perturbation with Bayesian Changepoint Variance Reset</h3>
+        <p class="paper-meta">Mehrdad Dastouri (Solo Author) &middot; 2026 &middot; Working Paper (10 Pages)</p>
+        <p class="paper-abstract">
+          Derives an exact 1-Wasserstein distributionally robust extension of the Gu&eacute;ant&ndash;Lehalle&ndash;Fernandez-Tapia (GLFT) market-making HJB control problem via Kantorovich&ndash;Rubinstein duality. Worst-case adverse drift enters as a linear diagonal penalty (&minus;k&epsilon;|q|) inside the Cole&ndash;Hopf Metzler tridiagonal operator, preserving O(Q&sup2;) spectral tractability (&lt;50 &mu;s) and proving strict spread monotonicity in &epsilon;. Couples strictly causal Normal-Inverse-Gamma BOCPD on 1-minute log realized volatility (for fast EWMA variance reset) with a rolling 60-minute one-sided 1-Wasserstein shift detector, calibrated strictly out-of-sample on April&ndash;September 2024 Binance 1-second ETH/USDC data.
+        </p>
+
+        <div class="metrics-grid">
+          <div class="metric">
+            <span class="metric-val">98.5%</span>
+            <span class="metric-lbl">Full-info oracle capture (Exp 1, 30 episodes)</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">&minus;94.4%</span>
+            <span class="metric-lbl">MDD vs. Classical GLFT (1.00% vs. 17.96%)</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">&minus;72.9%</span>
+            <span class="metric-lbl">Aug 1&ndash;5 crash MDD cut (Exp 2B empirical)</span>
+          </div>
+          <div class="metric">
+            <span class="metric-val">8 / 8</span>
+            <span class="metric-lbl">Strictly monotonic ablation splits</span>
+          </div>
+        </div>
+
+        <div class="paper-actions">
+          <a class="btn-small btn-doi" href="https://doi.org/10.5281/zenodo.24700163" target="_blank" rel="noopener">DOI: 10.5281/zenodo.24700163</a>
+          <a class="btn-small" href="https://github.com/MehrdadDastouri/clob-w1-bocpd-dro-glft" target="_blank" rel="noopener">Code &amp; Benchmarks</a>
+          <a class="btn-small" href="mailto:s.dastouri@alumni.sbu.ac.ir?subject=Request%3A%20CLOB%20W1-BOCPD-DRO-GLFT%20Working%20Paper%20(2026)">Manuscript (Upon Request)</a>
+          <button class="btn-small" id="bibToggle2" type="button">BibTeX</button>
+        </div>
+
+        <div class="bibtex-wrap" id="bibtexBox2">
+          <button class="btn-small copy-btn" id="bibCopy2" type="button">Copy</button>
+          <pre id="bibtexText2">@software{dastouri2026clob,
+  title   = {Regime-Aware Distributionally Robust Market Making in Non-Stationary CLOBs: Exact Wasserstein-1 HJB Perturbation with Bayesian Changepoint Variance Reset},
+  author  = {Dastouri, Mehrdad},
+  year    = {2026},
+  version = {1.0.0},
+  doi     = {10.5281/zenodo.24700163},
+  url     = {https://github.com/MehrdadDastouri/clob-w1-bocpd-dro-glft}
+}</pre>
+        </div>
+      </article>
+
+      <div class="pub-item">
+        <h3>Hybrid Multi-Filter Deep Learning-Based Feature Extraction for Stock Movement Prediction</h3>
+        <p class="meta">M.Sc. Thesis, Shahid Beheshti University &middot; 2022 &middot; Advisors: Dr. Hadi Farahani, Dr. Saeed Reza Kheradpisheh</p>
+        <p>
+          Engineered an autoencoder representation-learning and <code>tsfresh</code> statistical feature-extraction pipeline with p-value hypothesis filtering feeding a hybrid CNN-LSTM architecture for financial trend and closing-price forecasting.
+        </p>
+        <div class="paper-actions" style="margin-top: 0.65rem;">
+          <a class="btn-small" href="mailto:s.dastouri@alumni.sbu.ac.ir?subject=Request%3A%202022%20M.Sc.%20Thesis%20English%20Edition%20(SBU)">English Edition (Upon Request)</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Research &amp; Quantitative Engineering Experience</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Independent Machine Learning &amp; Quantitative Systems Researcher</span>
+          <span class="entry-date">Dec 2021 &ndash; Present</span>
+        </div>
+        <div class="entry-sub">Online Conformal Risk Control, Time-Series Foundation Models &amp; Market Microstructure</div>
+        <ul class="clean-list">
+          <li><strong>Time-Series Foundation Model Uncertainty Benchmarks (RADC-PID):</strong> Built a strictly causal multi-domain evaluation suite spanning 6 non-financial domains, 120 streaming trajectories (264,000 intervals), <code>Chronos-Bolt-Base</code> and <code>Quantile PatchTST</code> backbones, and 24 bit-exact future-perturbation causality unit tests.</li>
+          <li><strong>Vectorized Microstructure Simulator (VecAMMEnv):</strong> Architected a 32-environment vectorized NumPy/PyTorch AMM simulator with exact KKT arbitrage clearing, Welford online state normalization, PyTorch autograd Kantorovich-Rubinstein gradient penalties, and multi-seed ablation harnesses covering 2.68M+ discrete blocks.</li>
+          <li><strong>On-Chain RPC &amp; L2 Order-Book Forensics:</strong> Built archival Ethereum RPC pipelines (dRPC / Blockscout) to decode Uniswap v3 <code>Swap</code> events and high-frequency Level-2 order-book logging pipelines with strict out-of-sample shadow validation, fractional differentiation, and directional OFI features.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Independent Software &amp; Machine Learning Engineer</span>
+          <span class="entry-date">Aug 2016 &ndash; Nov 2021</span>
+        </div>
+        <div class="entry-sub">Project-Based Applied Data Science &amp; Backend Systems</div>
+        <ul class="clean-list">
+          <li><strong>Time-Series &amp; Predictive Modeling:</strong> Designed end-to-end Python machine learning pipelines (PyTorch, Scikit-learn, Gradient Boosting, LSTM/CNN) for time-series forecasting, anomaly detection, and tabular classification.</li>
+          <li><strong>Production Deployment:</strong> Containerized data-ingestion and model-inference services using Docker, Flask REST APIs, and automated Linux/Git testing workflows.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Shahid Beheshti University (SBU), Tehran, Iran</span>
+          <span class="entry-date">Sep 2020 &ndash; Oct 2022</span>
+        </div>
+        <div class="entry-sub">M.Sc. in Computer Science (Data Mining), Department of Computer Science, Faculty of Mathematical Sciences &middot; GPA: 3.7 / 4.0</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <span class="entry-title">Isfahan University of Technology (IUT), Isfahan, Iran</span>
+          <span class="entry-date">Sep 2008 &ndash; Sep 2012</span>
+        </div>
+        <div class="entry-sub">B.Sc. in Computer Engineering (Software Engineering) &middot; GPA: 3.0 / 4.0</div>
+      </div>
+    </section>
+
+    <section id="toolkit">
+      <h2>Research Areas &amp; Technical Toolkit</h2>
+      <div class="toolkit-grid">
+        <div class="toolkit-item">
+          <h3>Core Research Areas</h3>
+          <p>Online Conformal Risk Control, Time-Series Foundation Models, Distributionally Robust Reinforcement Learning, Stochastic Control, Quantitative Market Microstructure, Automated Market Makers &amp; Path Signatures.</p>
+        </div>
+        <div class="toolkit-item">
+          <h3>ML &amp; Optimization</h3>
+          <p>PyTorch, Chronos-Bolt, PatchTST, LightGBM, NumPy, SciPy, Pandas, Scikit-learn, tsfresh; PPO &amp; Distributionally Robust RL, Convex &amp; KKT Optimization, Wasserstein Ambiguity Sets, Conformal Prediction &amp; Purged CPCV.</p>
+        </div>
+        <div class="toolkit-item">
+          <h3>Programming &amp; Smart Contracts</h3>
+          <p>Python (Advanced), SQL, Bash / PowerShell, Solidity (Uniswap v4 Hook Specification &amp; EVM Gas Analysis).</p>
+        </div>
+        <div class="toolkit-item">
+          <h3>Quantitative &amp; Systems Infrastructure</h3>
+          <p>Causal Streaming Benchmarks, High-Frequency L2 Order-Book &amp; On-Chain RPC Forensics, Vectorized Simulation, Linux (WSL2), Git, Docker, Quarto, LaTeX, Pandoc.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Mehrdad Dastouri &middot; Academic CV available upon request</span>
+      <span>ORCID: <a href="https://orcid.org/0009-0003-7959-770X" target="_blank" rel="noopener">0009-0003-7959-770X</a> &middot; <a href="mailto:s.dastouri@alumni.sbu.ac.ir">s.dastouri@alumni.sbu.ac.ir</a></span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      function wireBib(toggleId, boxId, copyId, textId) {
+        var t = document.getElementById(toggleId);
+        var b = document.getElementById(boxId);
+        var c = document.getElementById(copyId);
+        var x = document.getElementById(textId);
+        if (!t || !b || !c || !x) return;
+        t.addEventListener("click", function () { b.classList.toggle("open"); });
+        c.addEventListener("click", function () {
+          navigator.clipboard.writeText(x.textContent).then(function () {
+            c.textContent = "Copied";
+            setTimeout(function () { c.textContent = "Copy"; }, 1800);
+          });
+        });
+      }
+      wireBib("bibToggle",  "bibtexBox",  "bibCopy",  "bibtexText");
+      wireBib("bibToggle2", "bibtexBox2", "bibCopy2", "bibtexText2");
+      wireBib("bibToggle3", "bibtexBox3", "bibCopy3", "bibtexText3");
+      wireBib("bibToggle4", "bibtexBox4", "bibCopy4", "bibtexText4");
+    })();
+  </script>
+</body>
+</html>
